@@ -1,0 +1,16 @@
+# API and application
+fastapi
+uvicorn[standard]
+pydantic>=2.0
+joblib
+numpy
+pandas
+requests
+streamlit
+
+# Notebook and model-comparison dependencies
+jupyterlab
+scikit-learn
+matplotlib
+seaborn
+xgboost
